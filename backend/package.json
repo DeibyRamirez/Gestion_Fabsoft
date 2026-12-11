@@ -51,7 +51,7 @@
     "express-rate-limit": "^8",
     "helmet": "^8",
     "jose": "^6",
-    "nodemailer": "^10.6.1",
+    "nodemailer": "^10.6.4",
     "pg": "^8",
     "pg-boss": "^12",
     "swagger-ui-express": "^5.0.1",
